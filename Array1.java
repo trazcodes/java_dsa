@@ -21,6 +21,8 @@ public class Array1 {
                 System.out.print("Not Found");
             }
         }
+        sc.close();
 
     }
+    
 }
